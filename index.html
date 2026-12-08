@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tanya Topacharova — Selected Projects</title>
-<meta name="description" content="Selected projects by Tanya Topacharova — full-stack web apps and AI automations, backed by 7+ years in QA automation and DevOps.">
+<meta name="description" content="Selected projects by Tanya Topacharova — Claudia (Crossroads AI Hackathon 2026 winner), full-stack web apps and AI automations, backed by 7+ years in QA automation and DevOps.">
 <link rel="canonical" href="https://tanya-topacharova-portfolio.pages.dev/">
 <!-- Open Graph (LinkedIn / Facebook) -->
 <meta property="og:type" content="website">
@@ -61,6 +61,9 @@
   h1.name{font-size:clamp(42px,8vw,82px);font-weight:600;line-height:1.02;letter-spacing:-.02em;margin:14px 0 0}
   .lead{font-size:clamp(17px,2.4vw,21px);color:var(--ink);max-width:620px;margin:22px 0 0}
   .hero .sub{font-size:15.5px;line-height:1.7;color:var(--muted);max-width:600px;margin:16px 0 0}
+  .award{margin-top:14px;font-size:15px;color:#3a3f4f;background:var(--chip);border:1px solid #ddd2f7;border-radius:12px;padding:10px 14px;display:inline-block}
+  .award a{color:var(--purple);font-weight:600;text-decoration:none}
+  .award a:hover{text-decoration:underline}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
   .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:40px;font-weight:600;font-size:14.5px;transition:.2s;border:1px solid transparent}
   .btn.primary{background:var(--purple);color:#fff}
@@ -175,6 +178,7 @@
     <div class="eyebrow">Selected Projects</div>
     <h1 class="name serif">Tanya<br>Topacharova</h1>
     <p class="lead">I ship full-stack web apps and AI automations end to end — backed by 7+ years in QA automation and DevOps engineering.</p>
+    <p class="award">🏆 <strong>Crossroads AI Hackathon 2026 winner</strong> with Claudia · Crossroads Pitching Final finalist · <strong>Founder Institute Fellowship</strong> &nbsp;<a href="Crossroads_AI_Hackathon_2026_Certificate.pdf" target="_blank" rel="noopener">View certificate ↗</a></p>
     <p class="sub">On the QA side, I built end-to-end and API test automation for a cross-border payment-orchestration platform — TypeScript with Playwright, Cucumber and Gherkin — tuned regression and performance suites, and debugged long-running distributed workflows to cut release-blocker resolution time. Earlier, as a DevOps engineer at SAP, I defined and led the team’s QA and release procedures and owned SAST security reporting.</p>
     <div class="cta">
       <a class="btn primary" href="mailto:tanya.topacharova@gmail.com">✉ Email me</a>
@@ -193,10 +197,25 @@
 
 <section id="featured">
   <div class="wrap">
-    <div class="sec-head reveal"><h2>Featured Projects</h2><span class="rule"></span><span class="count">01 — 04</span></div>
+    <div class="sec-head reveal"><h2>Featured Projects</h2><span class="rule"></span><span class="count">01 — 05</span></div>
+
+    <!-- Claudia -->
+    <article class="feat reveal">
+      <div class="media"><a href="Crossroads_AI_Hackathon_2026_Certificate.pdf" target="_blank" rel="noopener"><div class="browser"><div class="bar"><i class="r"></i><i class="y"></i><i class="g"></i></div><img src="images/crossroads-certificate.png" alt="Certificate of Achievement — Crossroads AI Hackathon 2026, Tanya Topacharova with the project Claudia, one of the six winning teams"></div></a></div>
+      <div class="info">
+        <span class="badge">Own product · Hackathon winner 2026</span><a class="visit" href="https://claudia-landing-kappa.vercel.app" target="_blank" rel="noopener">See the demo ↗</a>
+        <h3><a href="https://claudia-landing-kappa.vercel.app" target="_blank" rel="noopener">Claudia</a></h3>
+        <div class="tag">Manage your café or restaurant from a chat — the website and Instagram update themselves</div>
+        <div class="field"><span class="lbl">Problem</span>Small venues in Bulgaria change prices, sell out of dishes and close early every day, but their website, Instagram and delivery menus go stale because nobody has time to log in and edit them.</div>
+        <div class="field"><span class="lbl">Built</span>The owner writes to Claudia in Telegram, WhatsApp or Messenger — “cappuccino is 3.20 now”, “pizza is sold out” — approves a preview with one tap, and the change is applied to their website and Instagram. An LLM agent turns plain messages into structured edits; the site is rebuilt and published automatically. Live with its first venues in Sofia.</div>
+        <div class="field"><span class="lbl">Recognition</span>One of six winning teams at <strong>Crossroads AI Hackathon 2026</strong> (Sofia, 9–11 Oct), finalist in the Crossroads 2026 Pitching Final, and selected for a <strong>Founder Institute Fellowship</strong>. <a href="Crossroads_AI_Hackathon_2026_Certificate.pdf" target="_blank" rel="noopener">Certificate ↗</a></div>
+        <div class="field"><span class="lbl">My role</span>Founder and sole engineer — product, architecture, the chat agent, the admin and the deployment pipeline; pitched it at Crossroads.</div>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Claude API · MCP</span><span class="chip">Telegram Bot</span><span class="chip">Supabase</span><span class="chip">Vercel</span><span class="chip">Stripe</span></div>
+      </div>
+    </article>
 
     <!-- Coffique -->
-    <article class="feat reveal">
+    <article class="feat flip reveal">
       <div class="media"><a href="https://coffique.vercel.app/en" target="_blank" rel="noopener"><div class="browser"><div class="bar"><i class="r"></i><i class="y"></i><i class="g"></i></div><img src="images/coffique.png" alt="Coffique — bilingual café website"></div></a></div>
       <div class="info">
         <span class="badge">Client website · Live</span><a class="visit" href="https://coffique.vercel.app/en" target="_blank" rel="noopener">Visit live site ↗</a>
@@ -210,7 +229,7 @@
     </article>
 
     <!-- Nargile -->
-    <article class="feat flip reveal">
+    <article class="feat reveal">
       <div class="media phonewrap"><div class="phone"><img src="images/nargile.png" alt="Nargile Orders — live customer menu"></div></div>
       <div class="info">
         <span class="badge">Full-stack MVP</span>
@@ -224,7 +243,7 @@
     </article>
 
     <!-- Report -->
-    <article class="feat reveal">
+    <article class="feat flip reveal">
       <div class="media"><div class="browser"><div class="bar"><i class="r"></i><i class="y"></i><i class="g"></i></div><img src="images/report.png" alt="Social Media Report Platform — generated report"></div></div>
       <div class="info">
         <span class="badge">Live · real client reports</span>
@@ -238,7 +257,7 @@
     </article>
 
     <!-- Camp -->
-    <article class="feat flip reveal">
+    <article class="feat reveal">
       <div class="media"><a href="https://camp-explorer-website.tanya-topacharova.workers.dev" target="_blank" rel="noopener"><div class="browser"><div class="bar"><i class="r"></i><i class="y"></i><i class="g"></i></div><img src="images/camp.png" alt="Camp Explorer — bilingual marketing site"></div></a></div>
       <div class="info">
         <span class="badge">Client website</span><a class="visit" href="https://camp-explorer-website.tanya-topacharova.workers.dev" target="_blank" rel="noopener">Visit live site ↗</a>
