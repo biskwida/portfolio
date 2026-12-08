@@ -4,7 +4,6 @@ A static portfolio site showcasing selected projects: full-stack web apps, AI au
 
 - `index.html` — the single-page site (no build step)
 - `images/` — project screenshots
-- `Tanya_Topacharova_Portfolio.pdf` — downloadable PDF version
 
 ## Run locally
 
